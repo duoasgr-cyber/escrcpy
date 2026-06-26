@@ -86,7 +86,7 @@ export default {
       label: 'preferences.audio.audioBuffer.name',
       field: '--audio-buffer',
       type: 'InputNumber',
-      value: undefined,
+      value: 20,
       placeholder: 'preferences.audio.audioBuffer.placeholder',
       append: 'ms',
     },
